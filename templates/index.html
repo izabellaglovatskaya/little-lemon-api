@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Little Lemon</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Little Lemon</h1>
+        <p>Mediterranean restaurant</p>
+    </header>
+    <main>
+        <h2>Welcome</h2>
+        <p>Browse our menu and book a table.</p>
+        <ul>
+            <li><a href="{% url 'menu-list' %}">Menu API</a></li>
+            <li><a href="/restaurant/booking/tables/">Booking API</a></li>
+        </ul>
+    </main>
+</body>
+</html>
